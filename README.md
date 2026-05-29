@@ -103,9 +103,8 @@ ricisipjr@gmail.com
 Published on [Medium](#) and [Substack](#) — update these links with your actual URLs.
 
 ---
+Note: This document details the conceptual framework for "Phantom UI." All original design logic and terminology are the intellectual property of the author. Permissions beyond those granted by the CC BY-NC-ND license must be obtained in writing.
 
-## License
+License: This work is licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.](http://creativecommons.org/licenses/by-nc-nd/4.0/)
 
-This concept is published under the MIT License. See [LICENSE](LICENSE) for details.
-
-You are free to build on, implement, or extend this idea. Attribution appreciated.
+You are free to share, copy, and redistribute this material in any medium or format, provided that you give appropriate credit to the author, do not use this work for commercial purposes, and do not distribute any modified or derivative versions of this text.
